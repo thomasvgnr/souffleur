@@ -38,5 +38,10 @@ modele_secours:
 # The command of your AI command-line tool (name or full path). Without it, Souffleur runs without AI.
 commande_ia:
 
+# Windows : taille du modèle de transcription (tiny, base, small, medium, large-v3) et appareil (auto, cpu, cuda).
+# Windows only: transcription model size and device.
+whisper: small
+whisper_appareil: auto
+
 # Mots à signaler dans les packs, séparés par des virgules (souffleur-check). Words to flag in packs.
 mots_a_eviter:

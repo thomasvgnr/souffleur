@@ -19,6 +19,7 @@ One `key: value` per line, `#` for comments. Empty values are ignored. Restart t
 | `equipe_porte` | What your teammates answer. Souffleur stays silent on these. |
 | `proactif` | Topics where the AI suggests you step in unprompted. |
 | `modele`, `modele_rapport`, `modele_secours` | Models for the live session, the summary and the fallback. Empty: the tool's default. |
+| `whisper`, `whisper_appareil` | Windows only: transcription model size and device (`auto`, `cpu`, `cuda`). |
 | `commande_ia` | The AI command-line tool, name or full path. Empty: no AI. |
 | `mots_a_eviter` | Words `souffleur-check` flags in your packs. |
 

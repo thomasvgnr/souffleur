@@ -6,6 +6,9 @@ Work in this order and keep the person in the loop. Ask your questions in their 
 
 ## 1. Build and create the content folder
 
+On Windows, follow `windows/README.md` instead: run `windows\installer.bat`, and use `windows\verifier.bat` wherever this guide says `.build/release/souffleur-check` (same options, `--ia` included). Windows-only profile keys: `whisper:` and `whisper_appareil:`.
+
+
 ```sh
 ./build.sh
 .build/release/souffleur-check --init

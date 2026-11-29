@@ -1,6 +1,6 @@
 # Souffleur
 
-A live prompter for video calls on the Mac. Souffleur listens to the call on your machine, finds the right answer in your own notes, and shows it in a black island around the notch, right under the camera. With an AI switched on, it also drafts answers live, suggests questions to ask, stops you when you say something wrong, and writes the meeting summary at the end.
+A live prompter for video calls, on Mac and Windows (beta). Souffleur listens to the call on your machine, finds the right answer in your own notes, and shows it in a black island around the notch, right under the camera. With an AI switched on, it also drafts answers live, suggests questions to ask, stops you when you say something wrong, and writes the meeting summary at the end.
 
 It was built for one person who does client calls in a second language. This repository is the generic version: your context, your languages and your answers live in a folder of plain text files, and the idea is that your own AI assistant fills that folder with you.
 
@@ -16,6 +16,9 @@ It was built for one person who does client calls in a second language. This rep
 - Writes a meeting summary at the end of the call (decisions, actions, your commitments, a follow-up email) into your content folder.
 
 ## Requirements
+
+This section is for the Mac. For Windows, see [`windows/README.md`](windows/README.md): same content folder, same packs, Whisper for transcription, not yet tested on a real PC.
+
 
 - macOS 26 or later, Apple Silicon. A MacBook with a notch looks best; other screens get a small island at the top.
 - Swift 6 (Xcode or the Command Line Tools: `xcode-select --install`).
@@ -93,6 +96,6 @@ MIT, see `LICENSE`.
 
 ## En français
 
-Souffleur est un prompteur de call pour Mac. Il écoute la réunion sur ta machine, retrouve la réponse dans tes propres fiches et l'affiche dans une île noire autour de l'encoche, sous la caméra. Avec une IA, il rédige les réponses en direct, propose des questions à poser, t'arrête si tu dis une erreur et écrit le compte rendu à la fin.
+Souffleur est un prompteur de call pour Mac, et pour Windows en bêta (dossier `windows/`, transcription par Whisper, pas encore essayé sur un vrai PC). Il écoute la réunion sur ta machine, retrouve la réponse dans tes propres fiches et l'affiche dans une île noire autour de l'encoche, sous la caméra. Avec une IA, il rédige les réponses en direct, propose des questions à poser, t'arrête si tu dis une erreur et écrit le compte rendu à la fin.
 
 Installation : `./build.sh` puis `open ~/Applications/Souffleur.app`. Pour le régler, ouvre le dossier dans ton assistant de code et demande : « Lis SETUP-WITH-AI.md et configure Souffleur pour moi. » Ton contenu vit dans `~/Documents/Souffleur`, en fichiers texte. Le code est commenté en français.

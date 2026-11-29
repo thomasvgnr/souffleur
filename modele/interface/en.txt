@@ -123,3 +123,5 @@ rechargé = reset
 Écoute et sous-titres seulement, rien ne quitte le Mac = Listening and captions only, nothing leaves the Mac
 Écoute impossible. Le script reste utilisable. = Listening failed. The script is still usable.
 Équivalent au prix public : %@ dollars, non facturé avec l'abonnement. = Public price equivalent: %@ dollars, not billed with the subscription.
+Chargement de la transcription, la première fois prend quelques minutes. = Loading transcription, the first time takes a few minutes.
+Écoute en cours. = Listening.
