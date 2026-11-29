@@ -1,0 +1,3 @@
+# Hard words in the call language, with how to say them. Format: word = pronunciation.
+# Shown under the prompter when the word is in the text.
+Acme = AK-mee

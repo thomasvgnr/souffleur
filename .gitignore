@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+*.xcodeproj
+__pycache__/
+.DS_Store
+# Journaux d'essai et sorties de test : ils contiennent des paroles.
+*.jsonl
+scenario*.json

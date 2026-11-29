@@ -1,0 +1,45 @@
+# Word lists for Spanish (es). French and English are built into Souffleur; any other language needs
+# a file like this one, named after its ISO code: langues/de.txt, langues/it.txt…
+# One [section], then words separated by spaces, lowercase, accents allowed (they are ignored when matching).
+# A section present here replaces the built-in list for that language. "tournures": one phrase per line.
+
+[vides]
+# Very common words, ignored by the search.
+a al algo como con de del el ella ellos en es esa ese eso esta este esto estos fue ha hay la las le les lo los me mi muy nos o para pero por que se si sin sobre su sus te tu un una uno y ya yo usted ustedes nosotros cual cuando donde quien como puede pueden hacer hace tiene tienen decir
+
+[parasites]
+# Filler words: nothing to answer.
+eh este bueno vale ok sí si no gracias perdón pues claro vamos mira oye ah oh
+
+[interrogatifs]
+# Words that open a question.
+qué que cómo como por cuándo cuando dónde donde quién quien cuál cual cuánto cuanto cuántos puede pueden podría tiene hay es
+
+[appels]
+# Words asking for clarification.
+entiendo entendido aclarar concreto ejemplo explicar detallar repetir simple sencillo otra vez
+
+[liaisons]
+y entonces pero pues
+
+[charnieres]
+# Conjunctions where a prompter line may break.
+y pero porque que cuando si o entonces donde mientras aunque
+
+[grises]
+# Linking words shown in grey on the prompter.
+entonces y pero también luego además bueno básicamente
+
+[tournures]
+en resumen
+la idea es
+lo que hacemos es
+en la práctica
+por eso
+
+[reperes]
+# Very frequent words that identify the language of a sentence.
+el la los las es y que de en un una para con por no se lo
+
+[et]
+y

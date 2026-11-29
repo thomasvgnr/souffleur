@@ -1,0 +1,8 @@
+# phrase<TAB>expected node id(s), comma-separated. Run: souffleur-check modele/missions/exemple.md --eval tests/exemple.tsv
+how long will the whole thing take	ex-delai
+what do you need from us in terms of data	ex-donnees
+will you be able to access our ERP	ex-acces
+what's the budget for this	ex-prix
+can you hear me	cv-entendre
+sorry you're on mute	cv-muet
+could you tell us a bit about yourself	mo-pitch

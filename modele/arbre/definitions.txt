@@ -1,0 +1,10 @@
+# Technical words you may hear in a call, with a one-line meaning in YOUR language.
+# Format: term | variant = short definition. Shown at the bottom of the island when someone says them.
+# Termes techniques entendus en call, avec leur sens en une ligne dans TA langue.
+
+KPI | KPIs = indicateur clé de performance
+SLA = engagement de niveau de service, par exemple un délai de réponse garanti
+MVP = première version minimale, utilisable, pour tester l'idée
+SOW | statement of work = le document qui fixe le périmètre, les livrables et le prix d'une mission
+PO | purchase order = bon de commande du client
+go/no-go | go no go = la réunion où le client décide de lancer ou non

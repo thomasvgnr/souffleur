@@ -1,0 +1,42 @@
+# Ton profil Souffleur. Une ligne « clé: valeur ». Les lignes qui commencent par # sont ignorées.
+# Your Souffleur profile. One "key: value" per line. Lines starting with # are ignored.
+# Relance l'app après une modification. Restart the app after a change.
+
+# Ton nom complet, tel qu'il apparaît dans Teams ou Zoom. Your full name as shown in the meeting app.
+nom:
+# Ton prénom, utilisé par l'IA et dans les packs ({prenom}). Your first name.
+prenom:
+# D'autres façons dont ton nom apparaît en réunion, séparées par des virgules. Other spellings.
+noms_visio:
+
+# Ta langue (notes, conseils, interface, compte rendu) et celle de tes interlocuteurs, en codes ISO.
+# Your own language and your interlocutors' language, as ISO codes (fr, en, de, es, it, pt, nl…).
+langue: fr
+langue_call: en
+# Locales de transcription, si la région compte (en-GB, en-US, pt-BR…). Speech locales, optional.
+locale: fr-FR
+locale_call: en-GB
+
+# Qui tu es, en quelques mots, en anglais de préférence (l'IA le lit). Who you are, for the AI.
+metier: independent consultant
+# Les sujets sur lesquels on t'interroge, toi. Topics that are yours to answer.
+je_porte: the data, the method, the tools and my own background
+# Les collègues présents de ton côté, prénoms séparés par des virgules. Teammates on your side.
+equipe:
+# Ce que portent ces collègues : Souffleur se tait quand ces sujets leur sont adressés. What they own.
+equipe_porte: the price, the contract and the planning
+# Les sujets sur lesquels l'IA te propose d'intervenir de toi-même. Topics where you may chip in.
+proactif: the data, the method, the tools, security and the technical timeline
+
+# Modèle de l'IA du direct et du compte rendu, vide pour celui par défaut. AI models, empty for the default.
+modele:
+modele_rapport:
+modele_secours:
+
+# La commande de ton outil d'IA en ligne de commande (un nom ou un chemin). Sans elle, Souffleur marche
+# sans IA : écoute, recherche et prompteur seulement. L'outil doit accepter -p avec stream-json.
+# The command of your AI command-line tool (name or full path). Without it, Souffleur runs without AI.
+commande_ia:
+
+# Mots à signaler dans les packs, séparés par des virgules (souffleur-check). Words to flag in packs.
+mots_a_eviter:
